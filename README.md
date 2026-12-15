@@ -39,6 +39,27 @@ The read-only tools list and read your agents, workflows, playbooks, tasks, runs
 
 Deleting, changing access, changing the setup and committing to the knowledge pack need the admin role. Posting on a goal's epic needs the goal's owner or an admin, and moving its epics needs an admin.
 
+## Examples
+
+Ask in your own words, for example:
+
+- "Which of my Kadmo agents are free, and what is each one working on?"
+- "Run the bug-fix playbook on PROJ-142 and tell me when the run needs a decision."
+- "How is the run on PROJ-142 going? Show me what the agent did in its last step."
+- "Add to our knowledge pack that the checkout page's coupon field takes upper case only."
+
+## Your data
+
+The plugin runs nothing on your computer: it has no hooks, no scripts and no local server. Through the plugin, your coding tool connects only to Kadmo's server at app.kadmo.ai, over HTTPS and signed in as you. The server reads and changes data in your Kadmo account and, through your account, in the tracker and repositories it connects. What you send with a call, such as a job's text, is stored in your account. Kadmo's [privacy policy](https://kadmo.ai/privacy) says what Kadmo collects, why, and for how long.
+
+## Troubleshooting
+
+- **Sign-in doesn't open.** Connect to the Kadmo server again from your coding tool's list of MCP servers. Sign-in needs a Kadmo account that belongs to your team's account.
+- **A tool is missing or refused.** You see only the tools your role allows, and some need the admin role or the goal's owner. Ask an admin of your Kadmo account.
+- **A job doesn't start.** When a tool refuses, its answer says why: often the account's credit or daily cap, or no workspace given. A queued job waits for an online agent that holds its role.
+- **A run waits.** A ticket with blockers waits until they clear, and a gate can stop a run until someone decides. The run's status says which.
+- **Still stuck?** Write to [Kadmo support](https://kadmo.ai/support).
+
 ## Links
 
 - [Documentation](https://docs.kadmo.ai/mcp/overview)
