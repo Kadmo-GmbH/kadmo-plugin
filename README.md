@@ -24,7 +24,20 @@ The server signs you in with your Kadmo account over OAuth. The first time a ski
 
 ## What the tools can do
 
-Tools are marked read-only or destructive. Dispatching a job runs it on one of your account's agents. A job can spend your account's credit and is subject to its daily cap. Text you add to a job is stored with it, shown in Kadmo and available to the agent as context.
+You see the tools your role in the account allows: a member runs and follows work, and an admin also changes how the account is set up. Every tool is marked read-only or not, and the tools that may delete, overwrite or start work are marked destructive. The [tool reference](https://docs.kadmo.ai/mcp/tools) describes each one.
+
+The read-only tools list and read your agents, workflows, playbooks, tasks, runs and their transcripts, goals, change requests and knowledge pack. The other tools change something, in Kadmo or in the tools your account connects to it:
+
+- **Send work to agents.** Start, queue or send a job, a playbook run on a ticket, a validation or an analysis to one of your account's agents. Text you add to a job is stored with it, shown in Kadmo and available to the agent as context.
+- **Spend credit.** Jobs and runs spend your account's Kadmo credit and are subject to its daily cap. No tool makes a payment, buys credit or changes your plan.
+- **Post to your tracker.** Comment on a goal's epic with a note or your answers, create a goal's epic, and move an epic to another status or mark it done. A comment cannot be taken back.
+- **Publish.** Publish review suggestions to the Tasks page in Kadmo, and commit a change to your knowledge pack's repository, directly or as a pull request. A commit reaches your agents within minutes.
+- **Delete.** Delete a goal, a playbook, an agent role, or files and folders of your knowledge pack, overwrite a pack file, and take epics and issues out of a goal. A deleted goal cannot be restored, and a deleted pack file comes back only by reverting its commit.
+- **Change the setup.** Create and change playbooks, agent roles and workflows, switch a workflow on or off, choose which playbook each ticket type starts, and create or import goals.
+- **Change access.** Attach an agent to a workspace or detach it, and set the roles an agent may run. No tool adds people to your account or changes their role in it.
+- **Control runs and goals.** Approve a task, pause, resume, cancel or finish a run, pass a gate, run steps again, move a goal through its steps and hand it to another owner.
+
+Deleting, changing access, changing the setup and committing to the knowledge pack need the admin role. Posting on a goal's epic needs the goal's owner or an admin, and moving its epics needs an admin.
 
 ## Links
 
