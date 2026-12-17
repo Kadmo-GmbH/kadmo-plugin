@@ -1,6 +1,8 @@
 # Kadmo
 
-Kadmo runs AI agents on your team's tickets. This plugin connects Claude Code or Cursor to your Kadmo account through Kadmo's hosted MCP server, so you can dispatch work to your agents, follow tasks and runs, and edit your knowledge pack and playbooks from your coding tool.
+Kadmo runs AI agents on your team's tickets. This plugin connects Claude Code or Cursor to your Kadmo account through Kadmo's hosted MCP server, so you can dispatch work to your agents, follow tasks, runs and goals, and change your playbooks and what your agents know from your coding tool. A skill pack is what Kadmo's agents know, the files an agent reads before a job, and is not one of Claude's skills.
+
+New to Kadmo? The plugin needs a Kadmo account: [kadmo.ai](https://kadmo.ai/) says what Kadmo is and how to sign up.
 
 ## About Kadmo
 
@@ -13,10 +15,14 @@ Teams that also use OpenAI run a [Codex agent](https://kadmo.ai/compare/codex-al
 ## What's in it
 
 - **Kadmo's hosted MCP server**, over Streamable HTTP with OAuth. You see the tools your role in the account allows.
-- **Three skills** that use it:
-  - **kadmo-work-on-ticket**: run a playbook on a ticket and follow the run.
-  - **kadmo-fleet**: check your agents and dispatch a workflow to one.
-  - **kadmo-skill-pack-authoring**: change a knowledge-pack file safely.
+- **Seven skills** that use it. Each one first names the Kadmo account the session is bound to, and asks before it spends credit or does something that cannot be taken back:
+  - **kadmo-start**: which account is connected, what is set up there, how Kadmo works and which skill fits.
+  - **kadmo-work-on-ticket**: run a playbook on a ticket, or on a problem you describe, and follow the run to its result.
+  - **kadmo-review-tasks**: go through what waits for you, decide each one, and validate delivered work.
+  - **kadmo-goals**: see where a goal stands and move it through its decisions, plan, build and reviews.
+  - **kadmo-fleet**: check your agents, start one job of a workflow and follow it.
+  - **kadmo-playbooks**: read and change playbooks, which playbook each ticket type starts, and agent roles.
+  - **kadmo-skill-packs**: change a file of your skill pack without overwriting someone else's edit.
 
 ## Sign-in
 
@@ -26,27 +32,29 @@ The server signs you in with your Kadmo account over OAuth. The first time a ski
 
 You see the tools your role in the account allows: a member runs and follows work, and an admin also changes how the account is set up. Every tool is marked read-only or not, and the tools that may delete, overwrite or start work are marked destructive. The [tool reference](https://docs.kadmo.ai/mcp/tools) describes each one.
 
-The read-only tools list and read your agents, workflows, playbooks, tasks, runs and their transcripts, goals, change requests and knowledge pack. The other tools change something, in Kadmo or in the tools your account connects to it:
+The read-only tools list and read your agents, workflows, playbooks, tasks, runs and their transcripts, goals, change requests and skill pack. The other tools change something, in Kadmo or in the tools your account connects to it:
 
 - **Send work to agents.** Start, queue or send a job, a playbook run on a ticket, a validation or an analysis to one of your account's agents. Text you add to a job is stored with it, shown in Kadmo and available to the agent as context.
 - **Spend credit.** Jobs and runs spend your account's Kadmo credit and are subject to its daily cap. No tool makes a payment, buys credit or changes your plan.
 - **Post to your tracker.** Comment on a goal's epic with a note or your answers, create a goal's epic, and move an epic to another status or mark it done. A comment cannot be taken back.
-- **Publish.** Publish review suggestions to the Tasks page in Kadmo, and commit a change to your knowledge pack's repository, directly or as a pull request. A commit reaches your agents within minutes.
-- **Delete.** Delete a goal, a playbook, an agent role, or files and folders of your knowledge pack, overwrite a pack file, and take epics and issues out of a goal. A deleted goal cannot be restored, and a deleted pack file comes back only by reverting its commit.
+- **Publish.** Publish review suggestions to the Tasks page in Kadmo, and commit a change to your skill pack's repository, directly or as a pull request. A commit reaches your agents within minutes.
+- **Delete.** Delete a goal, a playbook, an agent role, or files and folders of your skill pack, overwrite a pack file, and take epics and issues out of a goal. A deleted goal cannot be restored, and a deleted pack file comes back only by reverting its commit.
 - **Change the setup.** Create and change playbooks, agent roles and workflows, switch a workflow on or off, choose which playbook each ticket type starts, and create or import goals.
 - **Change access.** Attach an agent to a workspace or detach it, and set the roles an agent may run. No tool adds people to your account or changes their role in it.
 - **Control runs and goals.** Approve a task, pause, resume, cancel or finish a run, pass a gate, run steps again, move a goal through its steps and hand it to another owner.
 
-Deleting, changing access, changing the setup and committing to the knowledge pack need the admin role. Posting on a goal's epic needs the goal's owner or an admin, and moving its epics needs an admin.
+Deleting, changing access, changing the setup and committing to the skill pack need the admin role. Posting on a goal's epic needs the goal's owner or an admin, and moving its epics needs an admin.
 
 ## Examples
 
 Ask in your own words, for example:
 
 - "Which of my Kadmo agents are free, and what is each one working on?"
-- "Run the bug-fix playbook on PROJ-142 and tell me when the run needs a decision."
+- "Run the bug-fix playbook on PROJ-142, then check whether the run waits for a decision."
 - "How is the run on PROJ-142 going? Show me what the agent did in its last step."
-- "Add to our knowledge pack that the checkout page's coupon field takes upper case only."
+- "Add to our skill pack that the checkout page's coupon field takes upper case only."
+- "Where does our checkout goal stand, and what does it still need from me?"
+- "What in Kadmo waits for me right now?"
 
 ## Your data
 
@@ -64,6 +72,11 @@ The plugin runs nothing on your computer: it has no hooks, no scripts and no loc
 
 - [Documentation](https://docs.kadmo.ai/mcp/overview)
 - [Tool reference](https://docs.kadmo.ai/mcp/tools)
+- [Playbooks](https://docs.kadmo.ai/workflows/playbooks)
+- [Roles](https://docs.kadmo.ai/skill-packs/roles)
+- [Agents](https://docs.kadmo.ai/app/agents)
+- [API](https://docs.kadmo.ai/api/overview)
+- [Plans and prices](https://kadmo.ai/pricing)
 - [Privacy](https://kadmo.ai/privacy)
 - [Terms](https://kadmo.ai/terms)
 - [Support](https://kadmo.ai/support)
