@@ -19,7 +19,7 @@ This skill uses the `kadmo` MCP server's tools. For what a playbook's steps and 
 ## 3. Change a playbook
 
 1. **Read it** with `get_playbook` in the same turn.
-2. **A seed is copied, never edited.** A global seed reads editable false; `manage_playbook` with the action duplicate makes the account's own copy, which is then changed. Without steps the copy is verbatim.
+2. **A seed is copied, never edited.** A seed that every account shares reads editable false; `manage_playbook` with the action duplicate makes the account's own copy, which is then changed. Without steps the copy is verbatim.
 3. **Find the step ids.** A step's `workflow_id` is an agent workflow id from `get_pack` with `include` set to `agent_workflows`; it is not a name from `list_workflows`.
 4. **Send the whole step list.** `manage_playbook` with the action update replaces the steps whole, so a step left out is dropped. Start from the read and change only what the person asked.
 5. **Write.** Name the account and the playbook and say what changes. A create, a duplicate or an update spends no credit and can be set back, so when the request asks for it, make it; when the request only asks a question, ask first. A delete is not one of them (see below). The answer names any step that fails a check, with its field.
@@ -36,7 +36,7 @@ A step's fields, and what each takes, are in `steps.md` beside this file. A dele
 ## 5. Add or change a role
 
 - `get_pack` with `include` set to roles lists the account's roles.
-- A skill pack is what Kadmo's agents know, the files an agent reads before a job, and is not one of Claude's skills. `manage_role` with the action create writes the role's file to the account's skill pack and registers it; update changes its label, colour, description or order; delete is refused while workflows, agents or files use it. The role's own text is a file of the pack, changed through the **kadmo-skill-packs** skill.
+- `manage_role` with the action create writes the role's file to the account's skill pack and adds the role to the account; update changes its label, colour, description or order; delete is refused while workflows, agents or files use it. The role's own text is a file of the pack, changed through the **kadmo-skill-packs** skill.
 - A slug is lowercase, at most twelve characters, and fixed once made.
 - Which agents may run a role is set with `set_agent_roles`, through the **kadmo-fleet** skill.
 

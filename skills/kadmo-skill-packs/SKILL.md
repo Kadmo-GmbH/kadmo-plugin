@@ -5,7 +5,7 @@ description: Changes a file of a Kadmo skill pack, which holds what Kadmo's agen
 
 # Change what Kadmo's agents know
 
-This skill uses the `kadmo` MCP server's tools. A skill pack is what Kadmo's agents know, the files an agent reads before a job, and is not one of Claude's skills. For what reaches an agent from the pack and when, `get_guide` reads the topic `what-reaches-an-agent`.
+This skill uses the `kadmo` MCP server's tools. For what reaches an agent from the pack and when, `get_guide` reads the topic `what-reaches-an-agent`.
 
 ## 1. Name the account
 
@@ -15,7 +15,7 @@ This skill uses the `kadmo` MCP server's tools. A skill pack is what Kadmo's age
 
 `get_pack` returns the pack's repository, its domains, its size against the limit, and what a write does there: a commit, a push, a pull request, or a refusal. On a pull-request pack nothing is live until a person merges.
 
-**A change made outside.** When the person merged a pull request or pushed to the pack's repository, or `whoami` with `include` set to setup says the pack is not mirrored yet, call `sync_pack` first: it pulls the repository and recomputes what the app reads from it. A write in commit or push mode syncs on its own.
+**A change made outside.** When the person merged a pull request or pushed to the pack's repository, or `whoami` with `include` set to setup says the pack is not mirrored yet, call `sync_pack` first: it reads the repository again and recomputes what the app reads from it. A write in commit or push mode syncs on its own.
 
 ## 3. Edit a file
 
@@ -23,7 +23,7 @@ This skill uses the `kadmo` MCP server's tools. A skill pack is what Kadmo's age
 2. **Read it.** `read_pack_file` returns the content and the `base_sha` to send back. If it reports `truncated` true, read again with `max_bytes` of at least its `bytes`, because a shortened body written back deletes the rest of the file.
 3. **Check the edit.** Call `write_pack_file` with the file's complete new body, its `base_sha` and `dry_run` true. It runs every check and writes nothing.
 4. **Write.** Name the account and the file, and call it again without `dry_run`. If it answers `stale_base_sha`, someone else changed the file: apply the edit to the content that answer carries and send it with the new sha.
-5. **New areas.** `scaffold_pack_node` creates a new module under a domain, or a whole new domain with its starter files; `write_pack_file` then fills them.
+5. **New areas.** `scaffold_pack_node` creates a new module under a domain, or a whole new domain with its first files; `write_pack_file` then fills them.
 
 ## 4. Remove a file or a domain
 
