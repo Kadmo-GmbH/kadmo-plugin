@@ -2,7 +2,7 @@
 
 Kadmo runs AI agents on your team's tickets. This plugin connects Claude Code or Cursor to your Kadmo account through Kadmo's hosted MCP server, so you can dispatch work to your agents, follow tasks, runs and goals, and change your playbooks from your coding tool.
 
-New to Kadmo? The plugin needs a Kadmo account: [kadmo.ai](https://kadmo.ai/) says what Kadmo is and how to sign up.
+New to Kadmo? The plugin needs a Kadmo account: [Kadmo's website](https://kadmo.ai/) says what Kadmo is and how to sign up.
 
 ## About Kadmo
 
@@ -71,11 +71,6 @@ The plugin runs nothing on your computer: it has no hooks, no scripts and no loc
 
 - [Documentation](https://docs.kadmo.ai/mcp/overview)
 - [Tool reference](https://docs.kadmo.ai/mcp/tools)
-- [Playbooks](https://docs.kadmo.ai/workflows/playbooks)
-- [Roles](https://docs.kadmo.ai/skill-packs/roles)
-- [Agents](https://docs.kadmo.ai/app/agents)
-- [API](https://docs.kadmo.ai/api/overview)
-- [Plans and prices](https://kadmo.ai/pricing)
 - [Privacy](https://kadmo.ai/privacy)
 - [Terms](https://kadmo.ai/terms)
 - [Support](https://kadmo.ai/support)

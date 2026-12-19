@@ -34,9 +34,9 @@ These calls leave something that no later call removes. Before each, name the ac
 
 Each phase has its reference file beside this one; read it before the phase's first write.
 
-- **Decide.** The analysis asks questions, the person answers, and the answers start the plan. `analyze_goal_epic`, `answer_goal_decisions`, `add_goal_note`, `lock_goal_decisions` and `rerun_goal_phase`: see `decisions.md`.
-- **Plan and Build.** The plan breaks each epic into tasks; the build pulls them into Tasks and starts them. `release_goal_hold`, `pull_goal_tasks`, `complete_goal_step`, `approve_goal_review` and `validate_tasks`: see `build-and-reviews.md`.
-- **The goal itself.** Creating, importing, changing, closing and deleting a goal. `create_goal`, `import_goals`, `update_goal`, `set_goal_members`, `set_goal_status`, `set_goal_step_playbook`, `close_goal_epics`, `set_goal_epic_status` and `delete_goal`: see `definitions.md`.
+- **Decide.** The analysis asks questions, the person answers, and the answers start the plan. `analyze_goal_epic`, `answer_goal_decisions`, `add_goal_note`, `lock_goal_decisions` and `rerun_goal_phase`: see the file named decisions beside this file.
+- **Plan and Build.** The plan breaks each epic into tasks; the build pulls them into Tasks and starts them. `release_goal_hold`, `pull_goal_tasks`, `complete_goal_step`, `approve_goal_review` and `validate_tasks`: see the file named build-and-reviews beside this file.
+- **The goal itself.** Creating, importing, changing, closing and deleting a goal. `create_goal`, `import_goals`, `update_goal`, `set_goal_members`, `set_goal_status`, `set_goal_step_playbook`, `close_goal_epics`, `set_goal_epic_status` and `delete_goal`: see the file named definitions beside this file.
 
 A call that starts an analysis, a plan, a build or a validation spends the account's credit: name the account and say so before it.
 

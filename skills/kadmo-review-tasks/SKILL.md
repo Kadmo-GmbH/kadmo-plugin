@@ -23,7 +23,7 @@ Summarise the page for the person: what waits, why, and what each one can do now
 
 ## 3. Put each decision to the person
 
-Nothing in the pool is decided for the person. For each task that needs a decision, say what the gate or the run asks, give the choices its `actions` list now, and wait for the person's choice. The ten actions, and what each one changes, are in `actions.md` beside this file: read it before offering a choice.
+Nothing in the pool is decided for the person. For each task that needs a decision, say what the gate or the run asks, give the choices its `actions` list now, and wait for the person's choice. The ten actions, and what each one changes, are in the file named actions beside this file: read it before offering a choice.
 
 ## 4. Apply the control
 
