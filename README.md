@@ -1,6 +1,6 @@
 # Kadmo
 
-Kadmo runs AI agents on your team's tickets. This plugin connects Claude Code or Cursor to your Kadmo account through Kadmo's hosted MCP server, so you can dispatch work to your agents, follow tasks, runs and goals, and change your playbooks and what your agents know from your coding tool. A skill pack is what Kadmo's agents know, the files an agent reads before a job, and is not one of Claude's skills.
+Kadmo runs AI agents on your team's tickets. This plugin connects Claude Code or Cursor to your Kadmo account through Kadmo's hosted MCP server, so you can dispatch work to your agents, follow tasks, runs and goals, and change your playbooks from your coding tool.
 
 New to Kadmo? The plugin needs a Kadmo account: [kadmo.ai](https://kadmo.ai/) says what Kadmo is and how to sign up.
 
@@ -15,14 +15,13 @@ Teams that also use OpenAI run a [Codex agent](https://kadmo.ai/compare/codex-al
 ## What's in it
 
 - **Kadmo's hosted MCP server**, over Streamable HTTP with OAuth. You see the tools your role in the account allows.
-- **Seven skills** that use it. Each one first names the Kadmo account the session is bound to, and asks before it spends credit or does something that cannot be taken back:
+- **Six skills** that use it. Each one first names the Kadmo account the session is bound to, and asks before it spends credit or does something that cannot be taken back:
   - **kadmo-start**: which account is connected, what is set up there, how Kadmo works and which skill fits.
   - **kadmo-work-on-ticket**: run a playbook on a ticket, or on a problem you describe, and follow the run to its result.
   - **kadmo-review-tasks**: go through what waits for you, decide each one, and validate delivered work.
   - **kadmo-goals**: see where a goal stands and move it through its decisions, plan, build and reviews.
   - **kadmo-fleet**: check your agents, start one job of a workflow and follow it.
   - **kadmo-playbooks**: read and change playbooks, which playbook each ticket type starts, and agent roles.
-  - **kadmo-skill-packs**: change a file of your skill pack without overwriting someone else's edit.
 
 ## Sign-in
 
@@ -32,7 +31,7 @@ The server signs you in with your Kadmo account over OAuth. The first time a ski
 
 You see the tools your role in the account allows: a member runs and follows work, and an admin also changes how the account is set up. Every tool is marked read-only or not, and the tools that may delete, overwrite or start work are marked destructive. The [tool reference](https://docs.kadmo.ai/mcp/tools) describes each one.
 
-The read-only tools list and read your agents, workflows, playbooks, tasks, runs and their transcripts, goals, change requests and skill pack. The other tools change something, in Kadmo or in the tools your account connects to it:
+A skill pack is what Kadmo's agents know, the files an agent reads before a job, and is not one of Claude's skills. The read-only tools list and read your agents, workflows, playbooks, tasks, runs and their transcripts, goals, change requests and skill pack. The other tools change something, in Kadmo or in the tools your account connects to it:
 
 - **Send work to agents.** Start, queue or send a job, a playbook run on a ticket, a validation or an analysis to one of your account's agents. Text you add to a job is stored with it, shown in Kadmo and available to the agent as context.
 - **Spend credit.** Jobs and runs spend your account's Kadmo credit and are subject to its daily cap. No tool makes a payment, buys credit or changes your plan.
@@ -52,9 +51,9 @@ Ask in your own words, for example:
 - "Which of my Kadmo agents are free, and what is each one working on?"
 - "Run the bug-fix playbook on PROJ-142, then check whether the run waits for a decision."
 - "How is the run on PROJ-142 going? Show me what the agent did in its last step."
-- "Add to our skill pack that the checkout page's coupon field takes upper case only."
 - "Where does our checkout goal stand, and what does it still need from me?"
 - "What in Kadmo waits for me right now?"
+- "What does Kadmo cost, and which plan are we on?"
 
 ## Your data
 
