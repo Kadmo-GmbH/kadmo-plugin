@@ -14,7 +14,7 @@ This skill uses the `kadmo` MCP server's tools. For what a playbook's steps and 
 ## 2. Read a playbook
 
 - `list_playbooks` lists every playbook with its exact slug, what it comes from (a seed, the account's copy of a seed, or its own), whether it is disabled, its roles and its steps in order.
-- `get_playbook` with the slug reads one whole: every step with its role, its workflow, its gate, its retries and its loopbacks. Its answer also says whether the caller may change it, and why not.
+- `get_playbook` with the slug reads one whole: every step with its role, its workflow, its gate and the step a run goes back to. Its answer also says whether the caller may change it, and why not.
 
 ## 3. Change a playbook
 
