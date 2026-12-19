@@ -25,7 +25,7 @@ This skill uses the `kadmo` MCP server's tools. For what a playbook's steps and 
 5. **Write.** Name the account and the playbook and say what changes. A new playbook, a copy or a change spends no credit and can be set back, so when the request asks for it, make it; when the request only asks a question, ask first. A delete is not one of them: see the next part. The answer names any step that fails a check, with its field.
 6. **Read it back** with `get_playbook` and report what it shows.
 
-A step's fields, and what each takes, are in `steps.md` beside this file. A delete of a playbook that no run uses and no ticket type starts deletes it, and nothing brings it back: read it first, name the account and the playbook, and wait for an explicit yes even when the request asked for the delete. A delete of a playbook that a run uses or a ticket type starts only marks it disabled; the answer names each ticket type that goes back to its default.
+A step's fields, and what each takes, are in the file named steps beside this file. A delete of a playbook that no run uses and no ticket type starts deletes it, and nothing brings it back: read it first, name the account and the playbook, and wait for an explicit yes even when the request asked for the delete. A delete of a playbook that a run uses or a ticket type starts only marks it disabled; the answer names each ticket type that goes back to its default.
 
 ## 4. Pick the playbook a ticket type starts
 

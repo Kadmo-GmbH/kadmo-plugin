@@ -1,7 +1,7 @@
 {
   "name": "kadmo",
   "displayName": "Kadmo",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "Run Kadmo's AI agents from your coding tool: dispatch work, read tasks and runs, and edit playbooks.",
   "author": { "name": "Kadmo GmbH" },
   "license": "Apache-2.0",
